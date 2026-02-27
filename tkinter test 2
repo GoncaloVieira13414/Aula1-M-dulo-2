@@ -1,0 +1,19 @@
+import tkinter as tk
+
+root = tk.Tk()
+
+root.title("Carro")
+root.geometry("720x1080+50+50")
+root.wm_resizable(width=True, height=True)
+
+label1 = tk.Label(root, text="Label 1")
+label1.pack(pady=100)
+
+button1 = tk.Button(root, text="Botton 1", font="Time 20 bold")
+button1.pack(pady=50)
+
+
+
+
+
+root.mainloop()
